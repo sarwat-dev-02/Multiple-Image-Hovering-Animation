@@ -1,0 +1,46 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+color: white;     
+}
+
+body{
+width: 100vw;
+height: 100vh;
+background-color: black;  
+}
+
+#container{
+width: 100vw;
+height: 100vh; 
+position: relative;
+}
+
+.elem{
+width: 100vw;
+height: 200px;
+border-bottom: 2px solid white;
+display:flex;
+justify-content: flex-start;
+align-items: center;
+}
+
+.elem h1{
+font-size: 5vw; 
+position: relative;   
+z-index: 9;
+mix-blend-mode: difference;
+
+}
+
+.elem img{
+height: 190px;
+width: 190px;
+object-fit: cover; 
+object-position: center;
+border-radius: 50%;  
+position: absolute;
+opacity: 0;
+transition: all liner 0.3s;
+}
